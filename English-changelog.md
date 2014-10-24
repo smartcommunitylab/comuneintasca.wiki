@@ -21,3 +21,16 @@ Released on October 24, 2014 at 12AM
 - Other minor adjustments of functionalities, usability and aesthetics
 
 
+### Version 2.1.0
+Published on Play on September 12, 2014 at 4.45PM
+
+- Redesigned the look and feel (home, side menu, lists, details, toolbar, icons)
+- Implemented the management of event series
+- Improved the display of the details for events and points of interest
+- Added settings panel from where it is possible to:
+   - Change the language from within the app
+   - Force data updates
+   - Force the cleaning up of images within the device
+- More data added and fixed
+- Added more info about the accessibility of the points of interest
+- Fixed several bugs
