@@ -34,3 +34,20 @@ Published on Play on September 12, 2014 at 4.45PM
 - More data added and fixed
 - Added more info about the accessibility of the points of interest
 - Fixed several bugs
+
+### Version 2.0.6
+Published on Play on July 14, 2014 at 11.45PM
+- Solved issue when viewing today's events
+
+### Version 2.0.5
+Published on Play on June 20, 2014 at 7AM
+- Improved images caching 
+- Better translations
+- Fixed minor issues
+
+### Version 2.0.4
+Published on Play on June 9, 2014 at 12PM
+- Fixed the bug that prevented the opening of ViaggiaTrento on some models 
+- Fixed the problem with translation on 2.3.x devices
+
+-END-
