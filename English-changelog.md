@@ -2,7 +2,7 @@
 Chronological list of changes made to the app "Trento - The City in Your Pocket"
 
 ### Version 2.1.1
-Released on October 24, 2014 at 12AM
+Published on Play on October 24, 2014 at 12AM
 - Fixed various problems in the management of lists (loading, scrolling, sorting)
 - Fixed problems with image loading
 - Improved the overall fluidity of the app
