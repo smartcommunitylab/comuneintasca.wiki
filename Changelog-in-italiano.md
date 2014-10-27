@@ -9,7 +9,7 @@ Caricata su Apple store il 25 ottobre 2014 (in attesa di revisione da parte di A
 - Migliorata la fluidità complessiva della app
 - I preferiti vengono mantenuti quando si aggiorna la app
 - Nelle mappe ora è possibile vedere la propria posizione
-- Risolti vari problemi nell'utilizzo del pulsante <back>
+- Risolti vari problemi nell'utilizzo del pulsante "back"
 - Migliorata la toolbar degli itinerari
 - Aggiunto raggruppamento per giorni nella visualizzazione di "tutti gli eventi" per i prossimi 7 o 30 giorni
 - Migliorata la gestione delle immagini non disponibili
