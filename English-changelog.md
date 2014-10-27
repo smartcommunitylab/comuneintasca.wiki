@@ -2,7 +2,8 @@
 Chronological list of changes made to the app "Trento - The City in Your Pocket"
 
 ### Version 2.1.1
-Published on Play on October 24, 2014 at 12AM
+Published on Play on October 24, 2014
+Uploaded to Apple store on October 25, 2014 (waiting for Apple's review)
 - Fixed various problems in the management of lists (loading, scrolling, sorting)
 - Fixed problems with image loading
 - Improved the overall fluidity of the app
@@ -22,7 +23,8 @@ Published on Play on October 24, 2014 at 12AM
 
 
 ### Version 2.1.0
-Published on Play on September 12, 2014 at 4.45PM
+Published on Play on September 12, 2014
+Published on Apple store on October 7, 2014
 
 - Redesigned the look and feel (home, side menu, lists, details, toolbar, icons)
 - Implemented the management of event series
@@ -36,18 +38,36 @@ Published on Play on September 12, 2014 at 4.45PM
 - Fixed several bugs
 
 ### Version 2.0.6
-Published on Play on July 14, 2014 at 11.45PM
+Published on Play on July 14, 2014
+Published on Apple store on July 25, 2014
 - Solved issue when viewing today's events
 
 ### Version 2.0.5
-Published on Play on June 20, 2014 at 7AM
+Published on Play on June 20, 2014
 - Improved images caching 
 - Better translations
 - Fixed minor issues
 
 ### Version 2.0.4
-Published on Play on June 9, 2014 at 12PM
+Published on Play on June 9, 2014
 - Fixed the bug that prevented the opening of ViaggiaTrento on some models 
 - Fixed the problem with translation on 2.3.x devices
+
+### Version 2.0.3
+Published on Play on June 3, 2014
+Pubblicata su Apple store il 11 giugno 2014
+- Corretto problema durante l'avvio della app
+- Piccoli miglioramenti di minor rilievo
+
+### Versione 2.0.2
+Published on Play store on May 29, 2014
+
+### Versione 2.0.1
+Published on Play store on May 29, 2014
+
+### Versione 2.0.0
+Published on Play store on May 29, 2014
+Pubblicata su Apple store on May 31, 2014
+- First release
 
 -END-
