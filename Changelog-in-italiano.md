@@ -2,7 +2,8 @@
 Elenco cronologico dei cambiamenti apportati alla app "Trento - Il Comune in Tasca"
 
 ### Versione 2.1.1
-Pubblicata su Play store il 24 ottobre 2014 alle ore 12:00
+Pubblicata su Play store il 24 ottobre 2014
+Caricata su Apple store il 25 ottobre 2014 (in attesa di revisione da parte di Apple)
 - Risolti vari problemi nella gestione delle liste (caricamento, scorrimento, ordinamento)
 - Risolti i problemi di caricamento delle immagini
 - Migliorata la fluidità complessiva della app
@@ -22,7 +23,8 @@ Pubblicata su Play store il 24 ottobre 2014 alle ore 12:00
 
 
 ### Versione 2.1.0
-Pubblicata su Play store il 12 settembre 2014 alle ore 14:45
+Pubblicata su Play store il 12 settembre 2014
+Pubblicata su Apple store il 7 ottobre 2014
 - Nuovo look and feel (home, menù, visualizzazione elenchi, informazioni di dettaglio, barra degli strumenti e icone)
 - Aggiunta gestione degli eventi di tipo "Manifestazione"
 - Migliore visualizzazione dei dettagli per eventi e punti di interesse
@@ -35,23 +37,36 @@ Pubblicata su Play store il 12 settembre 2014 alle ore 14:45
 - Sistemati diversi bachi
 
 ### Versione 2.0.6
-Pubblicata su Play store il 14 luglio 2014 alle ore 23:45
+Pubblicata su Play store il 14 luglio 2014
+Pubblicata su Apple store il 25 luglio 2014
 - Risolto problema nella visualizzazione degli eventi di oggi
 
 ### Versione 2.0.5
-Pubblicata su Play store il 20 giugno 2014 alle ore 07:00
+Pubblicata su Play store il 20 giugno 2014
 - Migliorata la gestione delle immagini sul dispositivo
 - Migliorata la traduzione in tedesco
 - Sistemati bachi minori
 
 ### Versione 2.0.4
-Pubblicata su Play store il 9 giugno 2014 alle ore 24:00
+Pubblicata su Play store il 9 giugno 2014
 - Sistemato il baco impediva l'apertura di ViaggiaTrento su alcuni modelli
 - Sistemato il problema di traduzione sui dispositivi 2.3.x
 
 ### Versione 2.0.3
-Pubblicata su Play store il 3 giugno 2014 alle ore 13:00
+Pubblicata su Play store il 3 giugno 2014
+Pubblicata su Apple store il 11 giugno 2014
 - Corretto problema durante l'avvio della app
 - Piccoli miglioramenti di minor rilievo
+
+### Versione 2.0.2
+Pubblicata su Play store il 29 maggio 2014
+
+### Versione 2.0.1
+Pubblicata su Play store il 29 maggio 2014
+
+### Versione 2.0.0
+Pubblicata su Play store il 29 maggio 2014
+Pubblicata su Apple store il 31 maggio 2014
+- Primo rilascio
 
 -FINE-
