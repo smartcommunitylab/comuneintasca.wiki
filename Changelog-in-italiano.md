@@ -3,6 +3,7 @@ Elenco cronologico dei cambiamenti apportati alla app "Trento - Il Comune in Tas
 
 ### Versione 2.1.1
 Pubblicata su Play store il 24 ottobre 2014
+
 Caricata su Apple store il 25 ottobre 2014 (in attesa di revisione da parte di Apple)
 - Risolti vari problemi nella gestione delle liste (caricamento, scorrimento, ordinamento)
 - Risolti i problemi di caricamento delle immagini
