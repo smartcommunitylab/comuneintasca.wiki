@@ -3,6 +3,7 @@ Chronological list of changes made to the app "Trento - The City in Your Pocket"
 
 ### Versione 3.0.0
 Published on Play on November 5, 2014
+
 Uploaded to Apple store on November 5, 2014 (waiting for Apple's review)
 - Major improvement about data update
 - Data are loaded dynamically from the ComunWeb CMS
@@ -18,6 +19,7 @@ Uploaded to Apple store on November 5, 2014 (waiting for Apple's review)
 
 ### Version 2.1.1
 Published on Play on October 24, 2014
+
 Uploaded to Apple store on October 25, 2014 (waiting for Apple's review)
 - Fixed various problems in the management of lists (loading, scrolling, sorting)
 - Fixed problems with image loading
@@ -39,8 +41,8 @@ Uploaded to Apple store on October 25, 2014 (waiting for Apple's review)
 
 ### Version 2.1.0
 Published on Play on September 12, 2014
-Published on Apple store on October 7, 2014
 
+Published on Apple store on October 7, 2014
 - Redesigned the look and feel (home, side menu, lists, details, toolbar, icons)
 - Implemented the management of event series
 - Improved the display of the details for events and points of interest
@@ -54,6 +56,7 @@ Published on Apple store on October 7, 2014
 
 ### Version 2.0.6
 Published on Play on July 14, 2014
+
 Published on Apple store on July 25, 2014
 - Solved issue when viewing today's events
 
@@ -70,9 +73,10 @@ Published on Play on June 9, 2014
 
 ### Version 2.0.3
 Published on Play on June 3, 2014
+
 Pubblicata su Apple store il 11 giugno 2014
-- Corretto problema durante l'avvio della app
-- Piccoli miglioramenti di minor rilievo
+- Fixed issue when starting the app
+- Minor enhancements
 
 ### Versione 2.0.2
 Published on Play store on May 29, 2014
@@ -82,6 +86,7 @@ Published on Play store on May 29, 2014
 
 ### Versione 2.0.0
 Published on Play store on May 29, 2014
+
 Pubblicata su Apple store on May 31, 2014
 - First release
 
