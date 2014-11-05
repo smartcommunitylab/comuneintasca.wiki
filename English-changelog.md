@@ -1,6 +1,21 @@
 # Detailed changelog
 Chronological list of changes made to the app "Trento - The City in Your Pocket"
 
+### Versione 3.0.0
+Published on Play on November 5, 2014
+Uploaded to Apple store on November 5, 2014 (waiting for Apple's review)
+- Major improvement about data update
+- Data are loaded dynamically from the ComunWeb CMS
+- Improved the handling of bullet points in text
+- Events within "Event series" are now ordered by date
+- Fixed ordering of "Main events" by date
+- Fixed localization issues in splashscreen and more
+- Fixed creating a favorite from a carousel item
+- When a search is canceled the list is restored
+- Fixed issues with itinerary map
+- Added sequential number in the popup of an itinerary POI
+- Exhibitions filter is now set correctly
+
 ### Version 2.1.1
 Published on Play on October 24, 2014
 Uploaded to Apple store on October 25, 2014 (waiting for Apple's review)
