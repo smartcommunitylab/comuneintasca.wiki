@@ -20,7 +20,7 @@ Uploaded to Apple store on November 5, 2014 (waiting for Apple's review)
 ### Version 2.1.1
 Published on Play on October 24, 2014
 
-Uploaded to Apple store on October 25, 2014 (waiting for Apple's review)
+Published on Apple store on October 29, 2014
 - Fixed various problems in the management of lists (loading, scrolling, sorting)
 - Fixed problems with image loading
 - Improved the overall fluidity of the app
