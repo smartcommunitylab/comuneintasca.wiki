@@ -3,6 +3,7 @@ Elenco cronologico dei cambiamenti apportati alla app "Trento - Il Comune in Tas
 
 ### Versione 3.0.0
 Pubblicata su Play store il 5 novembre 2014
+
 Caricata su Apple store il 5 novembre 2014 (in attesa di revisione da parte di Apple)
 - Importante miglioramento legato all'aggiornamento dei dati
 - I dati vengono caricati dinamicamente dal CMS ComunWeb
@@ -18,6 +19,7 @@ Caricata su Apple store il 5 novembre 2014 (in attesa di revisione da parte di A
 
 ### Versione 2.1.1
 Pubblicata su Play store il 24 ottobre 2014
+
 Pubblicata su Apple store il 29 ottobre 2014
 - Risolti vari problemi nella gestione delle liste (caricamento, scorrimento, ordinamento)
 - Risolti i problemi di caricamento delle immagini
@@ -39,6 +41,7 @@ Pubblicata su Apple store il 29 ottobre 2014
 
 ### Versione 2.1.0
 Pubblicata su Play store il 12 settembre 2014
+
 Pubblicata su Apple store il 7 ottobre 2014
 - Nuovo look and feel (home, menù, visualizzazione elenchi, informazioni di dettaglio, barra degli strumenti e icone)
 - Aggiunta gestione degli eventi di tipo "Manifestazione"
@@ -53,6 +56,7 @@ Pubblicata su Apple store il 7 ottobre 2014
 
 ### Versione 2.0.6
 Pubblicata su Play store il 14 luglio 2014
+
 Pubblicata su Apple store il 25 luglio 2014
 - Risolto problema nella visualizzazione degli eventi di oggi
 
@@ -69,6 +73,7 @@ Pubblicata su Play store il 9 giugno 2014
 
 ### Versione 2.0.3
 Pubblicata su Play store il 3 giugno 2014
+
 Pubblicata su Apple store il 11 giugno 2014
 - Corretto problema durante l'avvio della app
 - Piccoli miglioramenti di minor rilievo
@@ -81,6 +86,7 @@ Pubblicata su Play store il 29 maggio 2014
 
 ### Versione 2.0.0
 Pubblicata su Play store il 29 maggio 2014
+
 Pubblicata su Apple store il 31 maggio 2014
 - Primo rilascio
 
