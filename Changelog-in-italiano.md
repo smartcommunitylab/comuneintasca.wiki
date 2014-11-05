@@ -1,10 +1,24 @@
 # Changelog di dettaglio
 Elenco cronologico dei cambiamenti apportati alla app "Trento - Il Comune in Tasca"
 
+### Versione 3.0.0
+Pubblicata su Play store il 5 novembre 2014
+Caricata su Apple store il 5 novembre 2014 (in attesa di revisione da parte di Apple)
+- Importante miglioramento legato all'aggiornamento dei dati
+- I dati vengono caricati dinamicamente dal CMS ComunWeb
+- Migliorata la gestione di elenchi puntati nei testi 
+- Gli eventi all'interno di una manifestazione ora vengono ordinati per data
+- L'ordinamento cronologico degli "Eventi principali" è ora corretto
+- Risolti problemi di lingua nello splashscreen e altro
+- Risolta problema con la creazione di un preferito a partire da un elemento del carosello 
+- Quando si annulla una ricerca la lista viene ripristinata
+- Risolto problema con la mappa di un itinerario
+- Aggiunto numero progressivo nel popup del POI di un itinerario
+- Il filtro delle Mostre viene ora settato correttamente
+
 ### Versione 2.1.1
 Pubblicata su Play store il 24 ottobre 2014
-
-Caricata su Apple store il 25 ottobre 2014 (in attesa di revisione da parte di Apple)
+Pubblicata su Apple store il 29 ottobre 2014
 - Risolti vari problemi nella gestione delle liste (caricamento, scorrimento, ordinamento)
 - Risolti i problemi di caricamento delle immagini
 - Migliorata la fluidità complessiva della app
