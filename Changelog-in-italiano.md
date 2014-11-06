@@ -5,7 +5,6 @@ Elenco cronologico dei cambiamenti apportati alla app "Trento - Il Comune in Tas
 Pubblicata su Play store il 5 novembre 2014
 
 Caricata su Apple store il 5 novembre 2014 (in attesa di revisione da parte di Apple)
-- Importante miglioramento legato all'aggiornamento dei dati
 - I dati vengono caricati dinamicamente dal CMS ComunWeb
 - Migliorata la gestione di elenchi puntati nei testi 
 - Gli eventi all'interno di una manifestazione ora vengono ordinati per data
