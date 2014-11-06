@@ -5,8 +5,7 @@ Chronological list of changes made to the app "Trento - The City in Your Pocket"
 Published on Play store on November 5, 2014
 
 Pushed to Apple store on November 5, 2014 (waiting for Apple's review)
-- Major improvement about data update
-- Data are loaded dynamically from the ComunWeb CMS
+- Major improvement about data update (data are loaded dynamically from the ComunWeb CMS)
 - Improved the handling of bullet points in text
 - Events within "Event series" are now ordered by date
 - Fixed ordering of "Main events" by date
