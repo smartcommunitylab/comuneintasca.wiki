@@ -1,6 +1,23 @@
 # Changelog di dettaglio
 Elenco cronologico dei cambiamenti apportati alla app "Trento - Il Comune in Tasca"
 
+### Versione 3.0.1
+Pubblicata su Play store il ???
+
+Pubblicata su Apple store il ???
+- miglioramento delle prestazioni in fase di caricamento e scroll di liste lunghe
+- migliorata la velocità di accesso al menù
+- risolto ticket #26 (la categoria degli itinerari nella lista dei favoriti non veniva mostrata)
+- risolto ticket #27 (la categorie degli eventi nella lista dei favoriti non veniva tradotta)
+- risolto ticket #28 (la categorie di un evento nella vista di dettaglio non veniva tradotta)
+- risolto ticket #29 (aggiunto il campo categoria nel dettaglio delle manifestazioni)
+- risolto ticket #32 (traduzioni delle categorie di hotel e ristoranti)
+- risolto ticket #33 (hotel/ristoranti nella lista dei favoriti)
+- gli eventi previsti per oggi vengono mostrati fino alla mezzanotte di oggi
+- sistemata la gestione della data di fine per le manifestazioni
+- nella visualizzazione degli eventi a più giorni l'etichetta del giorno visualizzato resta fissa in cima alla lista
+- ottimizzazione della risoluzione delle immagini
+
 ### Versione 3.0.0
 Pubblicata su Play store il 5 novembre 2014
 
