@@ -1,6 +1,25 @@
 # Detailed changelog
 Chronological list of changes made to the app "Trento - The City in Your Pocket"
 
+
+### Version 3.0.1
+Published on Play store on November 25, 2014
+
+Pushed for review to Apple store on November 25, 2014
+- Improved performance when loading and displaying long lists
+- Improved the speed of access to the menu
+- In the 7-days and 30-days view the label of the day being visualized is sticky
+- Optimization of image resolution
+- Fixed ticket # 26 (the category of the routes in the list of favorites was not displayed)
+- Fixed ticket # 27 (the categories of events to bookmarks was not translated)
+- Fixed ticket # 28 (the categories of an event in the detail view was not translated)
+- Fixed ticket # 29 (added the category field in the detail of events)
+- Fixed ticket # 32 (translations of the categories of hotels and restaurants)
+- Fixed ticket # 33 (hotels / restaurants to bookmarks)
+- Events planned for today are shown up to midnight tonight
+- Fixed the management of end date for events
+- Fixed problem in navigation between events and the container of events to which they belong
+
 ### Versione 3.0.0
 Published on Play store on November 5, 2014
 
