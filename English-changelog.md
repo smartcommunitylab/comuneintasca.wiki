@@ -5,7 +5,7 @@ Chronological list of changes made to the app "Trento - The City in Your Pocket"
 ### Version 3.0.1
 Published on Play store on November 25, 2014
 
-Pushed for review to Apple store on November 25, 2014
+Published on Apple store on November 27, 2014
 - Improved performance when loading and displaying long lists
 - Improved the speed of access to the menu
 - In the 7-days and 30-days view the label of the day being visualized is sticky
