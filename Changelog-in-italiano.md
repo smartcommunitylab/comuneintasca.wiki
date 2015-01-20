@@ -27,7 +27,7 @@ Sottomessa a Apple store il 20/01/2015
 ### Versione 3.0.2
 Pubblicata su Play store il 28/11/2014
 
-Pubblicata su Apple store il ??/??/2014
+Pubblicata su Apple store il 03/12/2014
 - fix: dopo la ripresa da un lunga attesa viene mostrato lo sfondo blu
 - fix: visualizzazione di eventi complessi e dei loro figli eventi
 - fix: i preferiti non vengono mantenuti a seguito dell'aggiornamento dell'applicazione
