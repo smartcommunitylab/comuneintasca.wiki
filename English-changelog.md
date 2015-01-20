@@ -1,7 +1,54 @@
 # Detailed changelog
 Chronological list of changes made to the app "Trento - The City in Your Pocket"
 
+### Version 3.1.0
+Published on Play store on January 20, 2015
 
+Published on Apple store on ???, 2015
+- backend moved to Amazon servers
+- (on demand) sync fixed and improved
+- fix: local clean of cached images
+- fix: itinerary map
+- fix: show active filter in hotel/restaurant list
+- fix: wrong accent
+- fix: wrong order of itinerary steps
+- improved update procedure
+- added version number to credit screen
+- cosmetics to credit screen and exit poup
+- show "loading..." in list subheader
+- improved the visualization of details for "event series" and events
+- activated phone/email actions for events
+- max number of items in carousel set to 6
+- using full quality images within favorite list
+- restored the possibility of exiting the app (via popup)
+- refactoring
+- code cleanup
+
+
+### Version 3.0.2
+Published on Play store on November 28, 2014
+- fix: background screen after resuming from long standby
+- fix: visualization of complex events and their children events
+- fix: favourites were not kept when updating the app
+- improved event visualization
+
+Published on Apple store on ???, 2014
+
+
+### Versione 3.0.0
+Published on Play store on November 5, 2014
+
+Published on Apple store on November 7, 2014
+- Data are loaded dynamically from the ComunWeb CMS
+- Improved the handling of bullet points in text
+- Events within "Event series" are now ordered by date
+- Fixed ordering of "Main events" by date
+- Fixed localization issues in splashscreen and more
+- Fixed creating a favorite from a carousel item
+- When a search is canceled the list is restored
+- Fixed issues with itinerary map
+- Added sequential number in the popup of an itinerary POI
+- Exhibitions filter is now set correctly
 ### Version 3.0.1
 Published on Play store on November 25, 2014
 
