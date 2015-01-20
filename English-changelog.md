@@ -4,7 +4,7 @@ Chronological list of changes made to the app "Trento - The City in Your Pocket"
 ### Version 3.1.0
 Published on Play store on January 20, 2015
 
-Published on Apple store on ???, 2015
+Submitted to Apple store on January 20, 2015
 - backend moved to Amazon servers
 - (on demand) sync fixed and improved
 - fix: local clean of cached images
@@ -27,12 +27,12 @@ Published on Apple store on ???, 2015
 
 ### Version 3.0.2
 Published on Play store on November 28, 2014
+
+Published on Apple store on December 3, 2014
 - fix: background screen after resuming from long standby
 - fix: visualization of complex events and their children events
 - fix: favourites were not kept when updating the app
 - improved event visualization
-
-Published on Apple store on ???, 2014
 
 
 ### Versione 3.0.0
