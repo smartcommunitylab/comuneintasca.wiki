@@ -1,6 +1,39 @@
 # Changelog di dettaglio
 Elenco cronologico dei cambiamenti apportati alla app "Trento - Il Comune in Tasca"
 
+### Versione 3.1.0
+Pubblicata su Play store il 20/01/2015
+
+Sottomessa a Apple store il 20/01/2015
+- backend trasferito su server Amazon
+- sistemata a e migliorata la sync a richiesta
+- ripristinata la possibilità di uscire app (previo popup di conferma)
+- fix: pulizia delle immagini nella cache locale
+- fix: mappa dell'itinerario
+- fix: mostra il filtro attivo per la lista di hotel/ristoranti
+- fix: accento sbagliato
+- fix: ordine sbagliato nei passi di un itinerario
+- miglioramento della procedura di aggiornamento dei dati 
+- numero di versione aggiunto alla schermata dei credits
+- miglioramenti grafici allo schermata dei credits e al poup di uscita
+- mostra "caricamento in corso..." nel sottotitolo delle liste
+- migliorata la visualizzazione dei dettagli per le serie di eventi e per i sotto-eventi
+- attivato le azioni telefono e e-mail per gli eventi
+- il numero massimo di elementi nel carosello è 6
+- utilizzo di immagini di alta qualità nella lista dei preferiti
+- refactoring
+- pulizia del codice
+
+### Versione 3.0.2
+Pubblicata su Play store il 28/11/2014
+
+Pubblicata su Apple store il ??/??/2014
+- fix: dopo la ripresa da un lunga attesa viene mostrato lo sfondo blu
+- fix: visualizzazione di eventi complessi e dei loro figli eventi
+- fix: i preferiti non vengono mantenuti a seguito dell'aggiornamento dell'applicazione
+- migliore visualizzazione degli eventi
+
+
 ### Versione 3.0.1
 Pubblicata su Play store il 25/11/2014
 
