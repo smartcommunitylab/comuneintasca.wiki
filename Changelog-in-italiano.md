@@ -4,7 +4,7 @@ Elenco cronologico dei cambiamenti apportati alla app "Trento - Il Comune in Tas
 ### Versione 3.1.0
 Pubblicata su Play store il 20/01/2015
 
-Sottomessa a Apple store il 20/01/2015
+Pubblicata su Apple store il 26/01/2015
 - backend trasferito su server Amazon
 - sistemata a e migliorata la sync a richiesta
 - ripristinata la possibilità di uscire app (previo popup di conferma)
@@ -15,7 +15,7 @@ Sottomessa a Apple store il 20/01/2015
 - fix: ordine sbagliato nei passi di un itinerario
 - miglioramento della procedura di aggiornamento dei dati 
 - numero di versione aggiunto alla schermata dei credits
-- miglioramenti grafici allo schermata dei credits e al poup di uscita
+- miglioramenti grafici allo schermata dei credits e nel poup di uscita dalla app
 - mostra "caricamento in corso..." nel sottotitolo delle liste
 - migliorata la visualizzazione dei dettagli per le serie di eventi e per i sotto-eventi
 - attivato le azioni telefono e e-mail per gli eventi
